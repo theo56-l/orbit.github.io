@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "ORBIT — Space Intelligence",
+  "short_name": "ORBIT",
+  "description": "Tableau de bord spatial personnel avec globe 3D et suivi orbital.",
+  "lang": "fr-FR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070c16",
+  "theme_color": "#080d18",
+  "categories": [
+    "education",
+    "science",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
